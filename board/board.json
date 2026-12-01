@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-01",
   "tagline": "Every name here showed up 500 times or more.",
   "footer": {
-    "left": "Names as of November 25, 2026",
+    "left": "Updated every Monday",
     "right": "rewards.crossfitfortius.com"
   },
   "sections": [
@@ -22,7 +22,6 @@
         "Erin C.",
         "Hector G.",
         "Jacob S.",
-        "Jasmine A.",
         "Jason N.",
         "Jennifer G.",
         "Joanna C.",
@@ -73,6 +72,11 @@
       "names": []
     }
   ],
-  "summit": null,
+  "summit": {
+    "showFrom": "2026-12-01",
+    "points": "20,000",
+    "perks": "A plaque on the wall, a Summit jacket, two free months, and a Fortius benchmark workout you get to name.",
+    "names": []
+  },
   "thisWeek": []
 }
